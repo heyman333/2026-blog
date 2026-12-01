@@ -57,6 +57,11 @@ const AWARDS: ReadonlyArray<{ title: string; url: string; detail: ReadonlyArray<
   },
 ]
 
+const CERTIFICATIONS: ReadonlyArray<Career> = [
+  { period: `2026.11`, role: `SQLD — 한국데이터산업진흥원` },
+  { period: `2013.01`, role: `정보처리기사 — 한국산업인력공단` },
+]
+
 const AboutPage: React.FC = () => {
   return (
     <Container className="py-16 min-[768px]:py-20">
@@ -135,6 +140,21 @@ const AboutPage: React.FC = () => {
                   <li key={line}>{line}</li>
                 ))}
               </ul>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mt-16">
+        <h2 className="text-display-md font-bold text-ink">Certifications</h2>
+        <ul className="mt-6 border-t border-surface-pressed">
+          {CERTIFICATIONS.map((item) => (
+            <li
+              key={item.role}
+              className="flex flex-col gap-1 border-b border-surface-pressed py-5 sm:flex-row sm:gap-8"
+            >
+              <span className="w-48 shrink-0 text-body-sm tabular-nums text-body">{item.period}</span>
+              <span className="text-body-md-strong font-medium text-ink">{item.role}</span>
             </li>
           ))}
         </ul>
