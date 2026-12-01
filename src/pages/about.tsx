@@ -78,6 +78,12 @@ const AboutPage: React.FC = () => {
       <p className="mt-4 max-w-2xl text-body-md text-body">
         재밌어서 시작한 일이 결국 누군가에게 도움이 될 때 가장 큰 재미를 느낍니다.
       </p>
+      <a
+        href="https://mentoring.inflearn.com/mentors/6604"
+        className="mt-8 inline-block rounded-pill bg-primary px-6 py-3 text-button-md font-medium text-on-primary transition-colors duration-200 hover:bg-black-elevated"
+      >
+        멘토링 신청하기
+      </a>
 
       <section className="mt-16">
         <h2 className="text-display-md font-bold text-ink">Main Career</h2>
